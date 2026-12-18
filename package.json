@@ -1,0 +1,17 @@
+{
+  "name": "@sektin/helloworld",
+  "version": "1.0.1",
+  "description": "hello world test module",
+  "main": "helloWorld.js",
+  "type": "module",
+  "scripts": {
+    "start": "node helloWorld.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sektin/helloworld.git"
+  },
+  "author": "sektin",
+  "license": "ISC"
+}
